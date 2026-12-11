@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owroles — Café de especialidad</title>
+  <meta name="description" content="Owroles, café de especialidad tostado artesanalmente. Un rincón acoggado para amantes del café." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>" />
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">Owroles<span>.</span></a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#visitanos">Visítanos</a></li>
+        <li><a href="#contacto" class="btn btn-small">Reservar mesa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Café de especialidad · Tostado artesanal</p>
+          <h1>El café que <em>despierta</em> tus mañanas</h1>
+          <p class="lead">
+            En Owroles seleccionamos granos de origen único, los tostamos en pequeños
+            lotes y los preparamos con calma. Porque un buen café no se apura.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Ver el menú</a>
+            <a href="#visitanos" class="btn btn-ghost">Cómo llegar</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>100%</strong><span>Grano de origen</span></li>
+            <li><strong>48h</strong><span>Recién tostado</span></li>
+            <li><strong>7h–20h</strong><span>Todos los días</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" data-reveal aria-hidden="true">
+          <div class="cup">
+            <svg viewBox="0 0 200 200" class="cup-svg">
+              <ellipse cx="100" cy="170" rx="70" ry="12" fill="rgba(0,0,0,.25)" />
+              <path d="M45 70 h110 v45 a55 55 0 0 1 -110 0 z" fill="#f6ede2" />
+              <path d="M155 80 h14 a22 22 0 0 1 0 44 h-14" fill="none" stroke="#f6ede2" stroke-width="12" stroke-linecap="round" />
+              <path d="M45 70 h110 v14 h-110 z" fill="#6f4e37" />
+              <path d="M60 68 q10 -22 0 -40 M100 68 q10 -26 0 -48 M140 68 q10 -22 0 -40" fill="none" stroke="#f6ede2" stroke-width="7" stroke-linecap="round" opacity=".65" />
+            </svg>
+          </div>
+          <div class="badge badge-1">Latte art ♥</div>
+          <div class="badge badge-2">Origen: Huila, CO</div>
+        </div>
+      </div>
+      <a href="#historia" class="scroll-hint" aria-label="Bajar">↓</a>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="section" id="historia">
+      <div class="container split">
+        <div class="split-media" data-reveal>
+          <div class="photo photo-1">
+            <div class="photo-tag">Nuestro tueste</div>
+          </div>
+        </div>
+        <div class="split-text" data-reveal>
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>De un pequeño tueste a tu taza favorita</h2>
+          <p>
+            Owroles nació en 2018 en un local de 30 m² con una tostadora de segunda mano
+            y muchas ganas de hacer las cosas bien. Hoy seguimos igual: compramos directo
+            a productores, tostamos cada semana y te contamos de dónde viene tu café.
+          </p>
+          <ul class="checklist">
+            <li>Relación directa con productores</li>
+            <li>Tueste en pequeños lotes, cada semana</li>
+            <li>Baristas formados en extracción y catas</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary">Escríbenos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">El menú</p>
+          <h2>Clásicos bien hechos, y alguna sorpresa</h2>
+          <p>Preparaciones con café de especialidad y productos frescos cada día.</p>
+        </header>
+
+        <div class="menu-tabs" role="tablist" data-reveal>
+          <button class="tab is-active" role="tab" aria-selected="true" data-tab="cafes">Cafés</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="bebidas">Bebidas frías</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="postres">Postres</button>
+        </div>
+
+        <div class="menu-panels" data-reveal>
+          <ul class="menu-list is-active" id="cafes">
+            <li><div><h3>Espresso</h3><p>Doble shot, notas a cacao y caramelo</p></div><span>2,20 €</span></li>
+            <li><div><h3>Flat White</h3><p>Microespuma sedosa, ristretto doble</p></div><span>3,40 €</span></li>
+            <li><div><h3>Cappuccino Owroles</h3><p>La receta de la casa, desde 2018</p></div><span>3,20 €</span></li>
+            <li><div><h3>V60 individual</h3><p>Filtro de origen rotativo, 300 ml</p></div><span>3,80 €</span></li>
+            <li><div><h3>Cold Brew clásico</h3><p>18 horas de infusión en frío</p></div><span>3,60 €</span></li>
+          </ul>
+
+          <ul class="menu-list" id="bebidas">
+            <li><div><h3>Iced Latte</h3><p>Espresso, leche fría y hielo</p></div><span>3,60 €</span></li>
+            <li><div><h3>Cold Brew con naranja</h3><p>Cítricos y cacao, refrescante</p></div><span>4,10 €</span></li>
+            <li><div><h3>Matcha Latte</h3><p>Matcha ceremonial, opción vegetal</p></div><span>4,00 €</span></li>
+            <li><div><h3>Chocolate a la artesana</h3><p>Cacao 70%, leche entera</p></div><span>3,50 €</span></li>
+          </ul>
+
+          <ul class="menu-list" id="postres">
+            <li><div><h3>Croissant de mantequilla</h3><p>Hojaldre laminado, horneado cada mañana</p></div><span>2,40 €</span></li>
+            <li><div><h3>Banana bread</h3><p>Canela, nuez y un toque de vainilla</p></div><span>3,60 €</span></li>
+            <li><div><h3>Tarta de queso</h3><p>Cremosa, con compota de frutos rojos</p></div><span>4,50 €</span></li>
+            <li><div><h3>Galleta de chocolate</h3><p>Masa reposada 24h, sal en escamas</p></div><span>2,80 €</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section" id="galeria">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">El ambiente</p>
+          <h2>Un sitio para quedarse</h2>
+        </header>
+        <div class="gallery" data-reveal>
+          <figure class="g-item g-tall"><div class="photo photo-2"></div><figcaption>Barra de espresso</figcaption></figure>
+          <figure class="g-item"><div class="photo photo-3"></div><figcaption>Rincón de lectura</figcaption></figure>
+          <figure class="g-item"><div class="photo photo-4"></div><figcaption>Granos de la semana</figcaption></figure>
+          <figure class="g-item"><div class="photo photo-5"></div><figcaption>Terraza soleada</figcaption></figure>
+          <figure class="g-item g-wide"><div class="photo photo-6"></div><figcaption>Tardes de trabajo</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISITANOS -->
+    <section class="section section-dark" id="visitanos">
+      <div class="container split">
+        <div class="split-text" data-reveal>
+          <p class="eyebrow">Visítanos</p>
+          <h2>Estamos a la vuelta de la esquina</h2>
+          <dl class="info-list">
+            <div><dt>Dirección</dt><dd>Calle del Tostadero 12, bajo<br />28012 Madrid</dd></div>
+            <div><dt>Horario</dt><dd>Lunes a domingo<br />7:00 – 20:00</dd></div>
+            <div><dt>Teléfono</dt><dd><a href="tel:+34910000000">910 000 000</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hola@owroles.cafe">hola@owroles.cafe</a></dd></div>
+          </dl>
+          <div class="hero-actions">
+            <a href="https://maps.google.com/?q=Calle+del+Tostadero+12+Madrid" target="_blank" rel="noopener" class="btn btn-primary">Abrir en Google Maps</a>
+            <a href="https://wa.me/34910000000" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp</a>
+          </div>
+        </div>
+        <div class="split-media" data-reveal>
+          <div class="map" role="img" aria-label="Mapa de ubicación de Owroles">
+            <div class="map-pin">📍 Owroles</div>
+            <div class="map-grid" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="container narrow" data-reveal>
+        <header class="section-head">
+          <p class="eyebrow">Reservas y contacto</p>
+          <h2>Reserva tu mesa o escríbenos</h2>
+          <p>Respondemos en menos de 24 horas.</p>
+        </header>
+
+        <form class="contact-form" novalidate>
+          <div class="form-row">
+            <label>Nombre
+              <input type="text" name="nombre" placeholder="Tu nombre" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="tu@email.com" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Fecha
+              <input type="date" name="fecha" />
+            </label>
+            <label>Personas
+              <select name="personas">
+                <option>1</option><option selected>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6+</option>
+              </select>
+            </label>
+          </div>
+          <label>Mensaje
+            <textarea name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary btn-block">Enviar solicitud</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#inicio" class="logo">Owroles<span>.</span></a>
+      <ul class="footer-links">
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#visitanos">Visítanos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <p class="footer-copy">© <span id="year"></span> Owroles Café · Hecho con ☕ en Madrid</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
